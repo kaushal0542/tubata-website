@@ -1,0 +1,33 @@
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  Undefined variable $server in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  Undefined variable $username in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  Undefined variable $password in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:02:26 UTC] PHP Warning:  Undefined variable $dbname in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:02:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home/agzf28fcde2z/public_html/api/users.php:14
+Stack trace:
+#0 /home/agzf28fcde2z/public_html/api/users.php(14): mysqli_connect()
+#1 {main}
+  thrown in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  Undefined variable $server in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  Undefined variable $username in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  Undefined variable $password in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:06 UTC] PHP Warning:  Undefined variable $dbname in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home/agzf28fcde2z/public_html/api/users.php:14
+Stack trace:
+#0 /home/agzf28fcde2z/public_html/api/users.php(14): mysqli_connect()
+#1 {main}
+  thrown in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agzf28fcde2z/public_html/api/users.php on line 12
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  Undefined variable $server in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  Undefined variable $username in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  Undefined variable $password in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:26 UTC] PHP Warning:  Undefined variable $dbname in /home/agzf28fcde2z/public_html/api/users.php on line 14
+[08-Oct-2025 12:03:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home/agzf28fcde2z/public_html/api/users.php:14
+Stack trace:
+#0 /home/agzf28fcde2z/public_html/api/users.php(14): mysqli_connect()
+#1 {main}
+  thrown in /home/agzf28fcde2z/public_html/api/users.php on line 14
